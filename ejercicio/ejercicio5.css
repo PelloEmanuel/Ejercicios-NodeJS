@@ -1,0 +1,83 @@
+/* ── Variables de color ── */
+:root {
+  --accent: #c8f135;
+  --bg-terminal: #111;
+  --text-terminal: #e0e0e0;
+  --text-muted-term: #666;
+}
+
+/* ── Tipografía base ── */
+body {
+  background-color: #f8f9fa;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* ── Títulos de sección ── */
+.section-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.badge-ex {
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: #e9ecef;
+  color: #6c757d;
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+/* ── Bloque terminal ── */
+.terminal {
+  background: var(--bg-terminal);
+  border-radius: 8px;
+  padding: 20px 24px;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+  line-height: 1.9;
+  color: var(--text-terminal);
+}
+
+/* ── Líneas individuales ── */
+.log-line {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.prompt {
+  color: var(--accent);
+  user-select: none;
+  flex-shrink: 0;
+}
+
+.log-key {
+  color: var(--text-muted-term);
+}
+
+.log-val {
+  color: var(--accent);
+  font-weight: bold;
+}
+
+/* ── Navbar ── */
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+/* ── Footer ── */
+footer {
+  font-size: 0.8rem;
+}
+
+/* ── Scroll suave para los anclas ── */
+html {
+  scroll-behavior: smooth;
+}
